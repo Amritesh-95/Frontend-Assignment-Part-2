@@ -2,6 +2,10 @@
 
 A single, cohesive workspace unifying **Projects**, **Clients**, **Finance**, **Hiring**, and **Sales** under one shared design system, built for **Part 2: Five apps, one home**.
 
+## Design Thinking
+
+- **Why Red & Black?** The zinc-based dark theme with sharp red accents is a subtle nod to **Itachi Uchiha / the Akatsuki aesthetic**—dark, focused, and high-contrast without feeling cluttered. Beyond personal preference, the red-on-dark palette doubles as a functional signal: routine information stays calm in muted zinc tones, while overdue deliverables, urgent statuses, and primary actions immediately pop out.
+
 ## Highlights
 
 - **Unified Navigation & Role-Based Views:** Switch seamlessly between **Admin** (full access across all 5 modules, Client Call Prep, and the Design System) and **Editor** (focused view limited to **Projects** and **Clients**, with route guards via `AdminRoute`).
@@ -19,7 +23,7 @@ A single, cohesive workspace unifying **Projects**, **Clients**, **Finance**, **
 
 ## Project Structure
 
-```text
+
 ├── public/
 ├── src/
 │   ├── components/
