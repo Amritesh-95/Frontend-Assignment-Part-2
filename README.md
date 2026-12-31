@@ -23,30 +23,31 @@ A single, cohesive workspace unifying **Projects**, **Clients**, **Finance**, **
 
 ## Project Structure
 
-
+```text
 ├── public/
 ├── src/
 │   ├── components/
-│   │   ├── ui/             # Reusable design system primitives
-│   │   └── Sidebar.jsx     # Role-aware navigation & Admin/Editor switcher
+│   │   ├── ui/              # Reusable design system primitives
+│   │   └── Sidebar.jsx      # Role-aware navigation & Admin/Editor switcher
 │   ├── data/
-│   │   └── mockData.js     # Linked sample data across all 5 modules
+│   │   └── mockData.js      # Linked sample data across all 5 modules
 │   ├── pages/
-│   │   ├── Home.jsx        # Dashboard Overview
-│   │   ├── ClientCall.jsx  # Before the client call view
-│   │   ├── DesignSystem.jsx# Foundations & UI kit documentation
+│   │   ├── Home.jsx         # Dashboard Overview
+│   │   ├── ClientCall.jsx   # Before the client call view
+│   │   ├── DesignSystem.jsx # Foundations & UI kit documentation
 │   │   ├── Clients.jsx
 │   │   ├── Finance.jsx
 │   │   ├── Hiring.jsx
 │   │   └── Sales.jsx
 │   ├── projects/
-│   │   └── Projects.jsx    # Projects module with Admin-only Inspect Urgent
-│   ├── App.jsx             # Layout, BrowserRouter, and AdminRoute guards
-│   ├── index.css           # Tailwind directives & global scrollbar rules
+│   │   └── Projects.jsx     # Projects module with Admin-only Inspect Urgent
+│   ├── App.jsx              # Layout, BrowserRouter, and AdminRoute guards
+│   ├── index.css            # Tailwind directives & global scrollbar rules
 │   └── main.jsx
 ├── index.html
 ├── package.json
-└── vercel.json             # SPA rewrite rule for Vercel
+└── vercel.json              # SPA rewrite rule for Vercel
+```
 
 
 # Install dependencies
