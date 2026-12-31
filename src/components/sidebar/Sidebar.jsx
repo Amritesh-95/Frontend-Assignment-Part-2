@@ -9,8 +9,8 @@ const NAV_ITEMS = [
   { label: 'Finance', path: '/finance', roles: ['admin'] },
   { label: 'Hiring', path: '/hiring', roles: ['admin'] },
   { label: 'Sales', path: '/sales', roles: ['admin'] },
-  { label: 'Client Call', path: '/client-call', roles: ['admin', 'editor'] },
-  { label: 'Design System', path: '/design-system', roles: ['admin', 'editor'] },
+  { label: 'Client Call', path: '/client-call', roles: ['admin'] },
+  { label: 'Design System', path: '/design-system', roles: ['admin'] },
 ];
 
 export default function Sidebar({ role, setRole, isOpen = false, onClose }) {
@@ -110,10 +110,10 @@ export default function Sidebar({ role, setRole, isOpen = false, onClose }) {
           </div>
 
           <div className="mt-4 flex items-center gap-3 pt-1">
-            <Avatar name={role === 'admin' ? 'Amritesh Admin' : 'Editor User'} size="sm" />
+            <Avatar name={role === 'admin' ? 'Admin User' : 'Editor User'} size="sm" />
             <div className="min-w-0 flex-1">
               <p className="truncate text-sm font-medium text-zinc-100">
-                {role === 'admin' ? 'Amritesh' : 'Editor View'}
+                {role === 'admin' ? 'Admin View' : 'Editor View'}
               </p>
               <p className="truncate text-xs text-zinc-500">
                 {role === 'admin' ? 'Full access (5 modules)' : 'Projects & Clients only'}

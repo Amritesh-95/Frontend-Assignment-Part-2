@@ -48,9 +48,9 @@ export default function App() {
               <Route path="/" element={<Home role={role} />} />
               <Route path="/projects" element={<Projects role={role} />} />
               <Route path="/clients" element={<Clients role={role} />} />
-              <Route path="/client-call" element={<ClientCall role={role} />} />
-              <Route path="/design-system" element={<DesignSystem />} />
-
+              
+              <Route path="/client-call" element={<AdminRoute role={role}><ClientCall role={role} /></AdminRoute>} />
+              <Route path="/design-system" element={<AdminRoute role={role}><DesignSystem /></AdminRoute>} />
               <Route path="/finance" element={<AdminRoute role={role}><Finance /></AdminRoute>} />
               <Route path="/hiring" element={<AdminRoute role={role}><Hiring /></AdminRoute>} />
               <Route path="/sales" element={<AdminRoute role={role}><Sales /></AdminRoute>} />
