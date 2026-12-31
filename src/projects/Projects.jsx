@@ -125,7 +125,15 @@ export default function Projects({ role }) {
           </p>
         </div>
         {role === 'admin' && (
-          <Button onClick={() => setSelectedProject(projects[0])}>
+          <Button
+            onClick={() => {
+              const urgentProject =
+                projects.find((p) => p.status === 'Overdue') ||
+                projects.find((p) => p.priority === 'Urgent') ||
+                projects[0];
+              setSelectedProject(urgentProject);
+            }}
+          >
             Inspect Urgent
           </Button>
         )}
