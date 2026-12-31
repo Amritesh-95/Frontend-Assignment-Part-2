@@ -8,6 +8,12 @@ export const clients = [
     status: 'Active',
     activeProjectsCount: 1,
     nextDueDate: '2027-01-06',
+    waitingOn: 'client',
+    waitingNote: 'Final sign-off on color tokens and header spacing.',
+    lastClientMessage: {
+      text: 'Looks solid overall—just checking with our design lead on the button contrast and I will confirm by Friday.',
+      date: '2026-12-30',
+    },
   },
   {
     id: 'cl-2',
@@ -18,6 +24,12 @@ export const clients = [
     status: 'Active',
     activeProjectsCount: 1,
     nextDueDate: '2027-01-03',
+    waitingOn: 'us',
+    waitingNote: 'Ship mobile address autofill fix and share updated staging link.',
+    lastClientMessage: {
+      text: 'We tested the new checkout on iOS and the payment screen feels much faster. Waiting on the address autofill tweak.',
+      date: '2026-12-31',
+    },
   },
   {
     id: 'cl-3',
@@ -28,6 +40,12 @@ export const clients = [
     status: 'At Risk',
     activeProjectsCount: 1,
     nextDueDate: '2026-12-30',
+    waitingOn: 'us',
+    waitingNote: 'Fix overdue quota alert threshold bug and send revised ETA.',
+    lastClientMessage: {
+      text: 'The rate-limit alerts are still firing late on our staging cluster. Can we get an ETA before tomorrow’s standup?',
+      date: '2026-12-30',
+    },
   },
   {
     id: 'cl-4',
@@ -38,6 +56,12 @@ export const clients = [
     status: 'Onboarding',
     activeProjectsCount: 1,
     nextDueDate: '2027-01-18',
+    waitingOn: 'client',
+    waitingNote: 'Provide final HIPAA compliance copy and sample PDF upload.',
+    lastClientMessage: {
+      text: 'Legal is wrapping up the consent form wording—we will drop the final doc in Drive early next week.',
+      date: '2026-12-28',
+    },
   },
   {
     id: 'cl-5',
@@ -48,6 +72,12 @@ export const clients = [
     status: 'Completed',
     activeProjectsCount: 0,
     nextDueDate: '2026-12-15',
+    waitingOn: 'client',
+    waitingNote: 'Confirm Q1 support retainer renewal dates.',
+    lastClientMessage: {
+      text: 'Thanks for the smooth migration! We are reviewing the annual support proposal internally and will circle back.',
+      date: '2026-12-20',
+    },
   },
   {
     id: 'cl-6',
@@ -58,6 +88,12 @@ export const clients = [
     status: 'Active',
     activeProjectsCount: 1,
     nextDueDate: '2027-01-09',
+    waitingOn: 'client',
+    waitingNote: 'Approve telemetry warning severity levels from field ops team.',
+    lastClientMessage: {
+      text: 'The new diagnostics layout is great. I shared it with our field engineers to double-check the warning thresholds.',
+      date: '2026-12-29',
+    },
   },
   {
     id: 'cl-7',
@@ -68,6 +104,12 @@ export const clients = [
     status: 'At Risk',
     activeProjectsCount: 1,
     nextDueDate: '2026-12-27',
+    waitingOn: 'us',
+    waitingNote: 'Unblock KYC escalation queue API timeout and share test credentials.',
+    lastClientMessage: {
+      text: 'Manual review queue is still timing out on large batches. Let us know when a hotfix is pushed so we can re-verify.',
+      date: '2026-12-29',
+    },
   },
   {
     id: 'cl-8',
@@ -78,6 +120,12 @@ export const clients = [
     status: 'Active',
     activeProjectsCount: 1,
     nextDueDate: '2027-01-22',
+    waitingOn: 'us',
+    waitingNote: 'Add CSV export button to the solar forecasting comparison chart.',
+    lastClientMessage: {
+      text: 'Projected vs actual charts look super clean—could we add a quick CSV export before the executive demo?',
+      date: '2026-12-30',
+    },
   },
   {
     id: 'cl-9',
@@ -88,6 +136,12 @@ export const clients = [
     status: 'Onboarding',
     activeProjectsCount: 1,
     nextDueDate: '2027-01-30',
+    waitingOn: 'client',
+    waitingNote: 'Send brand asset taxonomy list and role permission matrix.',
+    lastClientMessage: {
+      text: 'Our creative director is finalizing the tag categories and should have them over to you by Monday.',
+      date: '2026-12-27',
+    },
   },
   {
     id: 'cl-10',
@@ -98,6 +152,12 @@ export const clients = [
     status: 'Active',
     activeProjectsCount: 1,
     nextDueDate: '2027-01-14',
+    waitingOn: 'us',
+    waitingNote: 'Walk through port clearance checklist automation on next call.',
+    lastClientMessage: {
+      text: 'Everything looks on track for the customs tracker. Ready for a quick walkthrough whenever you have 15 minutes.',
+      date: '2026-12-31',
+    },
   },
 ];
 
