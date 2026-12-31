@@ -1,16 +1,67 @@
-# React + Vite
+# Workspace — Unified Operations Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A single, cohesive workspace unifying **Projects**, **Clients**, **Finance**, **Hiring**, and **Sales** under one shared design system, built for **Part 2: Five apps, one home**.
 
-Currently, two official plugins are available:
+## Highlights
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Unified Navigation & Role-Based Views:** Switch seamlessly between **Admin** (full access across all 5 modules, Client Call Prep, and the Design System) and **Editor** (focused view limited to **Projects** and **Clients**, with route guards via `AdminRoute`).
+- **Design System (`/design-system`):** Dedicated documentation page covering foundations (**Colours**, **Type Scale**, **Spacing**) and reusable primitives in `src/components/ui` (**Button**, **Badge**, **Input/Select**, **Avatar**, **Modal**, **Card/StatCard**, **Tabs**, **Alerts**, **Empty State**, and **Table**).
+- **Dashboard Overview (`/`):** Live cross-module snapshot surfacing overdue deliverables, active work, overdue invoices, and open pipeline metrics.
+- **Before the Client Call (`/client-call`):** Pulls a client's contact info, active projects, invoices, and sales deals onto a single screen—highlighting the **last thing the client said** at the top without scrolling, plus side-by-side **Waiting on Client** and **Waiting on Us** sections.
+- **Inspect Urgent (Admin only):** Quick action in the Projects view that jumps directly to the first overdue or urgent deliverable.
+- **SPA Routing Ready:** Includes `vercel.json` rewrite rules so refreshing on nested routes works cleanly on Vercel.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** + **Vite**
+- **Tailwind CSS** (zinc-based dark theme with red accents)
+- **React Router** (`BrowserRouter`)
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── ui/             # Reusable design system primitives
+│   │   └── Sidebar.jsx     # Role-aware navigation & Admin/Editor switcher
+│   ├── data/
+│   │   └── mockData.js     # Linked sample data across all 5 modules
+│   ├── pages/
+│   │   ├── Home.jsx        # Dashboard Overview
+│   │   ├── ClientCall.jsx  # Before the client call view
+│   │   ├── DesignSystem.jsx# Foundations & UI kit documentation
+│   │   ├── Clients.jsx
+│   │   ├── Finance.jsx
+│   │   ├── Hiring.jsx
+│   │   └── Sales.jsx
+│   ├── projects/
+│   │   └── Projects.jsx    # Projects module with Admin-only Inspect Urgent
+│   ├── App.jsx             # Layout, BrowserRouter, and AdminRoute guards
+│   ├── index.css           # Tailwind directives & global scrollbar rules
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vercel.json             # SPA rewrite rule for Vercel
+
+
+# Install dependencies
+npm install
+
+# Run locally
+npm run dev
+
+# Build for production
+npm run build
+
+
+## AI Usage
+
+I used **Google Gemini** as a pair-programming and design collaborator throughout this build:
+
+- **Architecture & Scaffolding:** Structuring the linked mock dataset across all five modules (`src/data/mockData.js`), role-based route guarding (`AdminRoute`), and the unified component architecture.
+- **Design System:** Refining the `/design-system` page to document foundations (colours, type scale, spacing) alongside reusable primitives (`Button`, `Badge`, `Input/Select`, `Avatar`, `Modal`, `Card/StatCard`, `Tabs`, `Alerts`, `Empty State`, and `Table`).
+- **Debugging & Polish:** Fixing the Admin-only **Inspect Urgent** lookup in `Projects.jsx` so it selects overdue/urgent items dynamically, hiding scrollbars globally via `src/index.css`, and configuring `vercel.json` for SPA route rewrites.
+- **Documentation:** Drafting and organizing this `README.md`.
+
+All code, layout decisions, role-switching behavior, and visual hierarchy were reviewed, tested locally, and verified across both Admin and Editor views before deployment.
